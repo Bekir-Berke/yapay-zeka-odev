@@ -39,6 +39,7 @@ Her modül bağımsız çalışır; tablolar `outputs/tables/<modül>/`, grafikl
 ```bash
 .venv/bin/python -m src.m1_signal.run           # ~18 dk
 .venv/bin/python -m src.m2_image.run            # ~32 dk (Apple GPU/MPS)
+.venv/bin/python -m src.m2_image.denoise_experiment  # ~23 dk; gürültü azaltma deneyi (run.py'den sonra)
 .venv/bin/python -m src.m3_classification.run   # ~6 dk
 .venv/bin/python -m src.m4_regression.run       # ~10 dk
 .venv/bin/python -m src.m5_timeseries.run       # ~4 dk
@@ -65,5 +66,6 @@ Rapordaki bütün tablo ve şekiller `outputs/` altındaki dosyalardan alınmı�
   - M5: TimeSeriesSplit katları ve geleceğe bakmayan pencereler
   - M6: zamana göre bölme, genişleyen CV ve ülke ortalamaları
 - `tests/test_reproducibility.py`: Tohum sabitlemenin aynı sonucu verdiğini kontrol eder.
+- `tests/test_denoise.py`: M2 gürültü azaltma filtrelerinin temel özelliklerini kontrol eder.
 
 Ham veri gerektiren testler, veri indirilmemişse atlanır.
