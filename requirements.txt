@@ -1,0 +1,30 @@
+# Veri indirme
+wfdb
+medmnist
+ucimlrepo
+wbgapi
+yfinance
+openml
+requests
+pyarrow
+# Temel bilim kütüphaneleri
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+# Modelleme ve açıklanabilirlik
+lightgbm
+catboost
+linearmodels
+statsmodels
+prophet
+holidays
+PyWavelets
+imbalanced-learn
+shap
+tabulate
+# Derin öğrenme
+torch
+torchvision
+python-docx

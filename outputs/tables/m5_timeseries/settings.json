@@ -1,0 +1,19 @@
+{
+  "sarima_order": [
+    2,
+    0,
+    2
+  ],
+  "seasonal_order": [
+    1,
+    1,
+    1,
+    7
+  ],
+  "rnn_window": 28,
+  "rnn_hidden": 64,
+  "best_epoch": {
+    "LSTM": 116,
+    "GRU": 149
+  }
+}

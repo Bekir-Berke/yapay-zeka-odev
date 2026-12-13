@@ -1,0 +1,5 @@
+|                                            |   İstatistik | sd      |         p | Karar                                                                            |
+|:-------------------------------------------|-------------:|:--------|----------:|:---------------------------------------------------------------------------------|
+| F (havuzlanabilirlik, H₀: tüm αᵢ = 0)      |        12.46 | 37, 777 | 1.833e-56 | Ülke etkileri var → Pooled OLS reddedilir                                        |
+| Hausman (H₀: RE tutarlı)                   |       319.6  | 11      | 6.471e-62 | FE seçilir (V_FE − V_RE pozitif tanımlı değil; genelleştirilmiş ters kullanıldı) |
+| Mundlak, kümeye dayanıklı (H₀: RE tutarlı) |       186.9  | 11      | 3.903e-34 | FE seçilir                                                                       |

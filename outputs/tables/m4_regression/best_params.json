@@ -1,0 +1,22 @@
+{
+  "Ridge": {
+    "alpha": 10.129197956845726
+  },
+  "Lasso": {
+    "alpha": 0.0013292918943162175,
+    "sıfır olmayan katsayı": "104 / 204"
+  },
+  "CatBoost": {
+    "depth": 6,
+    "iterations": 1110,
+    "l2_leaf_reg": 1.5187479226722465,
+    "learning_rate": 0.03200592195658499
+  },
+  "Yapay Sinir Ağı": {
+    "alpha": 0.5248702648435535,
+    "hidden_layer_sizes": [
+      32
+    ],
+    "learning_rate_init": 0.0004628518674713464
+  }
+}

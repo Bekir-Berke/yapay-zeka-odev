@@ -1,0 +1,27 @@
+|              |   Ort. |SHAP| |
+|:-------------|--------------:|
+| TotalSF      |        0.0834 |
+| OverallQual  |        0.0530 |
+| OverallCond  |        0.0258 |
+| GrLivArea    |        0.0246 |
+| TotalBath    |        0.0224 |
+| LotArea      |        0.0219 |
+| GarageCars   |        0.0165 |
+| Neighborhood |        0.0164 |
+| Fireplaces   |        0.0149 |
+| Foundation   |        0.0148 |
+| KitchenQual  |        0.0146 |
+| RemodAge     |        0.0143 |
+| GarageFinish |        0.0139 |
+| YearBuilt    |        0.0122 |
+| GarageArea   |        0.0118 |
+| FireplaceQu  |        0.0108 |
+| GarageType   |        0.0103 |
+| ExterQual    |        0.0100 |
+| BsmtFinSF1   |        0.0085 |
+| BsmtFinType1 |        0.0083 |
+| BsmtUnfSF    |        0.0079 |
+| HouseAge     |        0.0079 |
+| CentralAir   |        0.0076 |
+| TotalPorchSF |        0.0072 |
+| BsmtQual     |        0.0072 |

@@ -1,0 +1,22 @@
+{
+  "rf_params": {
+    "max_depth": 16,
+    "min_samples_leaf": 50,
+    "max_features": "sqrt"
+  },
+  "cnn_val_records": [
+    "106",
+    "124",
+    "205",
+    "208"
+  ],
+  "cnn_best_epoch": 8,
+  "window": [
+    90,
+    162
+  ],
+  "band_hz": [
+    0.5,
+    40.0
+  ]
+}

@@ -1,0 +1,4 @@
+,İstatistik,sd,p,Karar
+"F (havuzlanabilirlik, H₀: tüm αᵢ = 0)",12.456578417720143,"37, 777",1.8326935146268683e-56,Ülke etkileri var → Pooled OLS reddedilir
+Hausman (H₀: RE tutarlı),319.5920668746619,11,6.471132824257939e-62,FE seçilir (V_FE − V_RE pozitif tanımlı değil; genelleştirilmiş ters kullanıldı)
+"Mundlak, kümeye dayanıklı (H₀: RE tutarlı)",186.869608804169,11,3.903083715151016e-34,FE seçilir

@@ -1,0 +1,24 @@
+,Ort. |SHAP|
+gov_consumption_gdp (within),0.6553463408073574
+ülke ort. büyüme (between),0.6300342369717133
+investment_gdp (within),0.3373835459606931
+log_gdp_pc_lag (within),0.31954297052071634
+life_expectancy (within),0.17015745627996207
+log_trade_gdp (within),0.120449454108104
+inflation (between),0.08279090901980231
+inflation (within),0.07478287324371512
+pop_growth (within),0.05616501215720846
+urban_pop (between),0.044674583666205185
+fdi_gdp (within),0.03414913320335275
+pop_growth (between),0.0263382197610644
+log_trade_gdp (between),0.020427824789045458
+log_gdp_pc_lag (between),0.018818401515314723
+life_expectancy (between),0.018326223358912586
+unemployment (within),0.014084957877995892
+secondary_enrollment (between),0.013464200722808536
+urban_pop (within),0.013150838478705042
+gov_consumption_gdp (between),0.01066101810952107
+investment_gdp (between),0.010068156656278108
+unemployment (between),0.008498688982037804
+secondary_enrollment (within),0.007082694604706088
+fdi_gdp (between),0.0022684636455176034

@@ -1,0 +1,49 @@
+{
+  "Lojistik Regresyon | SMOTE ile": {
+    "C": 19.938938493554577,
+    "smote__k_neighbors": 10,
+    "smote__sampling_strategy": 0.25
+  },
+  "Lojistik Regresyon | SMOTE'suz": {
+    "C": 21.42302175774105
+  },
+  "LightGBM | SMOTE ile": {
+    "colsample_bytree": 0.8842651558743149,
+    "learning_rate": 0.013940305267157801,
+    "min_child_samples": 86,
+    "n_estimators": 278,
+    "num_leaves": 39,
+    "reg_lambda": 0.35127047262708466,
+    "subsample": 0.7257423924305306,
+    "subsample_freq": 1,
+    "smote__k_neighbors": 5,
+    "smote__sampling_strategy": 0.25
+  },
+  "LightGBM | SMOTE'suz": {
+    "colsample_bytree": 0.7727780074568463,
+    "learning_rate": 0.023927528765580644,
+    "min_child_samples": 68,
+    "n_estimators": 269,
+    "num_leaves": 35,
+    "reg_lambda": 7.8527554947242555,
+    "subsample": 0.6931085361721216,
+    "subsample_freq": 1
+  },
+  "MLP | SMOTE ile": {
+    "alpha": 0.0001531418971165476,
+    "hidden_layer_sizes": [
+      32
+    ],
+    "learning_rate_init": 0.000356181942760077,
+    "smote__k_neighbors": 10,
+    "smote__sampling_strategy": 0.25
+  },
+  "MLP | SMOTE'suz": {
+    "alpha": 0.07852755494724252,
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "learning_rate_init": 0.0008574153197420803
+  }
+}

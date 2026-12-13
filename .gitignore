@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/
+outputs/models/
+.pytest_cache/
+# Word geçici kilit dosyaları
+~$*
