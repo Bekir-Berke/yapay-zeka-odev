@@ -8,3 +8,5 @@ outputs/models/
 .pytest_cache/
 # Word geçici kilit dosyaları
 ~$*
+# Rapor dosyaları depoda tutulmaz (yalnızca yerel)
+report/

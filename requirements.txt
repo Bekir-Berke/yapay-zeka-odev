@@ -27,4 +27,3 @@ tabulate
 # Derin öğrenme
 torch
 torchvision
-python-docx

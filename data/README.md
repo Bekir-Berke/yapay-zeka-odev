@@ -25,7 +25,7 @@ hastanın atımları hem train hem teste düşmemelidir. Bunun için de Chazal
 **m2 – BloodMNIST.** Resmi ayrım: train 11.959 / val 1.712 / test 3.421.
 Sınıflar orta düzeyde dengesiz (en az: bazofil 852, en çok: nötrofil 2.330).
 Segmentasyon maskesi yoktur. Bu yüzden IoU/Dice metrikleri uygulanamaz,
-raporda gerekçesiyle belirtilecek.
+raporda gerekçesiyle belirtilmiştir.
 
 **m3 – Bank Marketing.** Pozitif sınıf oranı %11,7. Eksik değerler:
 `job` 288, `education` 1.857, `contact` 13.020, `poutcome` 36.959.

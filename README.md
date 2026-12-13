@@ -28,7 +28,7 @@ src/
   m5_timeseries/     elektrik yükü tahmini (OPSD + Open-Meteo)
   m6_panel/          panel veri analizi (Dünya Bankası WDI)
 outputs/             üretilen grafik ve tablolar
-report/              teknik rapor
+tests/               sızıntı ve tekrarlanabilirlik testleri
 ```
 
 ## Çalıştırma
@@ -47,15 +47,8 @@ Her modül bağımsız çalışır; tablolar `outputs/tables/<modül>/`, grafikl
 
 ## Rapor
 
-```bash
-.venv/bin/python -m report.build_report         # → report/rapor_iskeleti.docx
-.venv/bin/python -m report.build_report --taslak  # → report/rapor_taslak.docx (yorum taslaklarıyla)
-```
-
-Betik `outputs/` altındaki tablo ve şekilleri okuyup Word belgesine yerleştirir,
-böylece rapordaki sayılar her zaman son çalıştırmayla aynıdır. Belge yeniden
-üretilince Word'de yapılan değişikliklerin üzerine yazılır: düzenlemeye
-başlamadan önce farklı bir adla kaydedin.
+Teknik rapor (PDF) bu depoda yer almaz; ders sistemine ayrıca teslim edilmiştir.
+Rapordaki bütün tablo ve şekiller `outputs/` altındaki dosyalardan alınmıştır.
 
 ## Testler
 
@@ -72,6 +65,5 @@ başlamadan önce farklı bir adla kaydedin.
   - M5: TimeSeriesSplit katları ve geleceğe bakmayan pencereler
   - M6: zamana göre bölme, genişleyen CV ve ülke ortalamaları
 - `tests/test_reproducibility.py`: Tohum sabitlemenin aynı sonucu verdiğini kontrol eder.
-- `tests/test_report_format.py`: Rapordaki Türkçe sayı biçimini kontrol eder.
 
 Ham veri gerektiren testler, veri indirilmemişse atlanır.
